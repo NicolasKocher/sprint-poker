@@ -9,16 +9,22 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "react": "^19.2.0",
-    "react-dom": "^19.2.0",
-    "@netlify/functions": "^2.4.0",
-    "@netlify/blobs": "^10.3.3"
+    "@netlify/blobs": "^11.1.15",
+    "@netlify/functions": "^7.1.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
   },
   "devDependencies": {
-    "@types/node": "^22.14.0",
-    "@vitejs/plugin-react": "^5.0.0",
-    "typescript": "~5.8.2",
-    "vite": "^6.2.0",
-    "netlify-cli": "^17.0.0"
+    "@types/node": "^22.20.8",
+    "@vitejs/plugin-react": "^5.2.0",
+    "netlify-cli": "^27.33.0",
+    "typescript": "~5.9.3",
+    "vite": "^7.3.8"
+  },
+  "overrides": {
+    "tar": "^8.2.4"
+  },
+  "engines": {
+    "node": ">=22.12.0"
   }
 }
